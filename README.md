@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="PolyDots" src="./assets/banner.jpg" width="760">
+</p>
+
 # PolyDots
 
 PolyDots — это открытый, local-first отряд 24/7 агентов («Дотов»), собранный поверх инструментов и протоколов, которые уже доказали свою надёжность.
