@@ -1,0 +1,16 @@
+{
+  "name": "polydots",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test \"src/__specs__/**/*.spec.ts\"",
+    "test:memory": "node --test src/__specs__/memory.spec.ts",
+    "guard": "node scripts/run-guard.mjs",
+    "hooks:install": "node scripts/install-hooks.mjs"
+  }
+}
